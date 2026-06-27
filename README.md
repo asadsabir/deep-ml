@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**1** solved · 1 problems · 0 labs · 0 math · 0 intuition
+**4** solved · 4 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,7 +12,10 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-06-27 | [solution](problems/0116-derivative-of-a-polynomial) |
 | [Hamming Distance for Kanerva Coding](https://www.deep-ml.com/problems/647) | easy | 2026-06-15 | [solution](problems/0647-hamming-distance-for-kanerva-coding) |
+| [Alpha-Beta Pruning Implementation](https://www.deep-ml.com/problems/632) | medium | 2026-06-27 | [solution](problems/0632-alpha-beta-pruning-implementation) |
+| [Distributed Mode/Median with Message Passing](https://www.deep-ml.com/problems/1097) | hard | 2026-06-27 | [solution](problems/1097-distributed-mode-median-with-message-passing) |
 
 ---
 

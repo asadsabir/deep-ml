@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:00:36.456Z",
+  "generated_at": "2026-12-26T06:00:38.836Z",
   "items": {
     "problem:647": {
       "kind": "problem",
@@ -13,6 +13,45 @@
       "last_pushed_at": "2026-06-15T16:40:44.852Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:632": {
+      "kind": "problem",
+      "id": "632",
+      "title": "Alpha-Beta Pruning Implementation",
+      "difficulty": "medium",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/632",
+      "path": "problems/0632-alpha-beta-pruning-implementation",
+      "first_solved_at": "2026-06-27T21:30:20.473Z",
+      "last_pushed_at": "2026-06-27T21:30:20.473Z",
+      "language": "python",
+      "lines": 68
+    },
+    "problem:1097": {
+      "kind": "problem",
+      "id": "1097",
+      "title": "Distributed Mode/Median with Message Passing",
+      "difficulty": "hard",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/1097",
+      "path": "problems/1097-distributed-mode-median-with-message-passing",
+      "first_solved_at": "2026-06-27T22:40:01.212Z",
+      "last_pushed_at": "2026-06-27T22:40:01.212Z",
+      "language": "python",
+      "lines": 34
+    },
+    "problem:116": {
+      "kind": "problem",
+      "id": "116",
+      "title": "Derivative of a Polynomial",
+      "difficulty": "easy",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/116",
+      "path": "problems/0116-derivative-of-a-polynomial",
+      "first_solved_at": "2026-06-27T22:52:42.353Z",
+      "last_pushed_at": "2026-06-27T22:52:42.353Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
