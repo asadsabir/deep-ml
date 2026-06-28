@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**4** solved · 4 problems · 0 labs · 0 math · 0 intuition
+**8** solved · 8 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,9 +12,13 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [CLIP Image-Text Alignment Score Filtering](https://www.deep-ml.com/problems/785) | easy | 2026-06-28 | [solution](problems/0785-clip-image-text-alignment-score-filtering) |
 | [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-06-27 | [solution](problems/0116-derivative-of-a-polynomial) |
+| [Episodic Info Dictionary Aggregation](https://www.deep-ml.com/problems/665) | easy | 2026-06-28 | [solution](problems/0665-episodic-info-dictionary-aggregation) |
 | [Hamming Distance for Kanerva Coding](https://www.deep-ml.com/problems/647) | easy | 2026-06-15 | [solution](problems/0647-hamming-distance-for-kanerva-coding) |
 | [Alpha-Beta Pruning Implementation](https://www.deep-ml.com/problems/632) | medium | 2026-06-27 | [solution](problems/0632-alpha-beta-pruning-implementation) |
+| [Implementing a Kinematic Vehicle Model for Autonomous Driving](https://www.deep-ml.com/problems/498) | medium | 2026-06-28 | [solution](problems/0498-implementing-a-kinematic-vehicle-model-for-autonomous-driving) |
+| [Jacobian Matrix Calculation](https://www.deep-ml.com/problems/202) | medium | 2026-06-28 | [solution](problems/0202-jacobian-matrix-calculation) |
 | [Distributed Mode/Median with Message Passing](https://www.deep-ml.com/problems/1097) | hard | 2026-06-27 | [solution](problems/1097-distributed-mode-median-with-message-passing) |
 
 ---
