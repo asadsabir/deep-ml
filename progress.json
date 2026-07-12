@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:00:43.508Z",
+  "generated_at": "2026-12-26T06:00:45.591Z",
   "items": {
     "problem:647": {
       "kind": "problem",
@@ -117,6 +117,19 @@
       "last_pushed_at": "2026-06-29T22:51:18.926Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:690": {
+      "kind": "problem",
+      "id": "690",
+      "title": "Hybrid Vision Transformer for Multi-Task Driving Perception",
+      "difficulty": "hard",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/690",
+      "path": "problems/0690-hybrid-vision-transformer-for-multi-task-driving-perception",
+      "first_solved_at": "2026-07-12T23:55:53.404Z",
+      "last_pushed_at": "2026-07-12T23:55:53.404Z",
+      "language": "python",
+      "lines": 93
     }
   }
 }
