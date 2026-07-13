@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 10 problems · 0 labs · 0 math · 0 intuition
+**11** solved · 11 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -16,6 +16,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-06-27 | [solution](problems/0116-derivative-of-a-polynomial) |
 | [Episodic Info Dictionary Aggregation](https://www.deep-ml.com/problems/665) | easy | 2026-06-28 | [solution](problems/0665-episodic-info-dictionary-aggregation) |
 | [Hamming Distance for Kanerva Coding](https://www.deep-ml.com/problems/647) | easy | 2026-06-15 | [solution](problems/0647-hamming-distance-for-kanerva-coding) |
+| [Label Encoding for Ordinal Variables](https://www.deep-ml.com/problems/356) | easy | 2026-07-13 | [solution](problems/0356-label-encoding-for-ordinal-variables) |
 | [Vector Norms (L1/L2/L-inf) and the Frobenius Norm](https://www.deep-ml.com/problems/328) | easy | 2026-06-29 | [solution](problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm) |
 | [Alpha-Beta Pruning Implementation](https://www.deep-ml.com/problems/632) | medium | 2026-06-27 | [solution](problems/0632-alpha-beta-pruning-implementation) |
 | [Implementing a Kinematic Vehicle Model for Autonomous Driving](https://www.deep-ml.com/problems/498) | medium | 2026-06-28 | [solution](problems/0498-implementing-a-kinematic-vehicle-model-for-autonomous-driving) |
