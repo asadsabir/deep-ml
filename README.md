@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**11** solved · 11 problems · 0 labs · 0 math · 0 intuition
+**13** solved · 11 problems · 0 labs · 0 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -23,6 +23,13 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Jacobian Matrix Calculation](https://www.deep-ml.com/problems/202) | medium | 2026-06-28 | [solution](problems/0202-jacobian-matrix-calculation) |
 | [Distributed Mode/Median with Message Passing](https://www.deep-ml.com/problems/1097) | hard | 2026-06-27 | [solution](problems/1097-distributed-mode-median-with-message-passing) |
 | [Hybrid Vision Transformer for Multi-Task Driving Perception](https://www.deep-ml.com/problems/690) | hard | 2026-07-12 | [solution](problems/0690-hybrid-vision-transformer-for-multi-task-driving-perception) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Ask the wrong crowd](https://www.deep-ml.com/intuition/ask-the-wrong-crowd) | easy | 2026-12-24 | [solution](intuition/ask-the-wrong-crowd-ask-the-wrong-crowd) |
+| [Which answer do people prefer?](https://www.deep-ml.com/intuition/which-answer-preferred) | easy | 2026-12-24 | [solution](intuition/which-answer-preferred-which-answer-do-people-prefer) |
 
 ---
 

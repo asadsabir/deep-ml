@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:00:47.663Z",
+  "generated_at": "2026-12-26T06:00:49.766Z",
   "items": {
     "problem:647": {
       "kind": "problem",
@@ -143,6 +143,32 @@
       "last_pushed_at": "2026-07-13T19:35:24.053Z",
       "language": "python",
       "lines": 17
+    },
+    "intuition:ask-the-wrong-crowd": {
+      "kind": "intuition",
+      "id": "ask-the-wrong-crowd",
+      "title": "Ask the wrong crowd",
+      "difficulty": "easy",
+      "category": "Learning from rewards",
+      "url": "https://www.deep-ml.com/intuition/ask-the-wrong-crowd",
+      "path": "intuition/ask-the-wrong-crowd-ask-the-wrong-crowd",
+      "first_solved_at": "2026-12-24T22:15:08.589Z",
+      "last_pushed_at": "2026-12-24T22:15:08.589Z",
+      "language": "python",
+      "lines": 11
+    },
+    "intuition:which-answer-preferred": {
+      "kind": "intuition",
+      "id": "which-answer-preferred",
+      "title": "Which answer do people prefer?",
+      "difficulty": "easy",
+      "category": "Learning from rewards",
+      "url": "https://www.deep-ml.com/intuition/which-answer-preferred",
+      "path": "intuition/which-answer-preferred-which-answer-do-people-prefer",
+      "first_solved_at": "2026-12-24T22:44:07.718Z",
+      "last_pushed_at": "2026-12-24T22:44:07.718Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
