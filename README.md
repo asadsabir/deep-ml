@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**13** solved · 11 problems · 0 labs · 0 math · 2 intuition
+**14** solved · 12 problems · 0 labs · 0 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -21,6 +21,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Alpha-Beta Pruning Implementation](https://www.deep-ml.com/problems/632) | medium | 2026-06-27 | [solution](problems/0632-alpha-beta-pruning-implementation) |
 | [Implementing a Kinematic Vehicle Model for Autonomous Driving](https://www.deep-ml.com/problems/498) | medium | 2026-06-28 | [solution](problems/0498-implementing-a-kinematic-vehicle-model-for-autonomous-driving) |
 | [Jacobian Matrix Calculation](https://www.deep-ml.com/problems/202) | medium | 2026-06-28 | [solution](problems/0202-jacobian-matrix-calculation) |
+| [Quaternion SLERP Interpolation](https://www.deep-ml.com/problems/1212) | medium | 2026-12-26 | [solution](problems/1212-quaternion-slerp-interpolation) |
 | [Distributed Mode/Median with Message Passing](https://www.deep-ml.com/problems/1097) | hard | 2026-06-27 | [solution](problems/1097-distributed-mode-median-with-message-passing) |
 | [Hybrid Vision Transformer for Multi-Task Driving Perception](https://www.deep-ml.com/problems/690) | hard | 2026-07-12 | [solution](problems/0690-hybrid-vision-transformer-for-multi-task-driving-perception) |
 
