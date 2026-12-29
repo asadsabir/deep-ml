@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:25:40.151Z",
+  "generated_at": "2026-12-29T17:58:29.058Z",
   "items": {
     "problem:647": {
       "kind": "problem",
@@ -254,6 +254,19 @@
       "path": "math/0108-dimension-reduction-principal-components-and-partial-least-squares",
       "first_solved_at": "2026-12-29T02:25:35.391Z",
       "last_pushed_at": "2026-12-29T02:25:35.391Z"
+    },
+    "problem:12": {
+      "kind": "problem",
+      "id": "12",
+      "title": "Singular Value Decomposition (SVD) of 2x2 Matrix",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/12",
+      "path": "problems/0012-singular-value-decomposition-svd-of-2x2-matrix",
+      "first_solved_at": "2026-12-29T17:58:28.439Z",
+      "last_pushed_at": "2026-12-29T17:58:28.439Z",
+      "language": "python",
+      "lines": 56
     }
   }
 }
