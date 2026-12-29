@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**15** solved · 12 problems · 0 labs · 1 math · 2 intuition
+**16** solved · 12 problems · 0 labs · 1 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -36,6 +36,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Ask the wrong crowd](https://www.deep-ml.com/intuition/ask-the-wrong-crowd) | easy | 2026-12-24 | [solution](intuition/ask-the-wrong-crowd-ask-the-wrong-crowd) |
+| [At least one right](https://www.deep-ml.com/intuition/at-least-one-right) | easy | 2026-12-29 | [solution](intuition/at-least-one-right-at-least-one-right) |
 | [Which answer do people prefer?](https://www.deep-ml.com/intuition/which-answer-preferred) | easy | 2026-12-24 | [solution](intuition/which-answer-preferred-which-answer-do-people-prefer) |
 
 ---
