@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**18** solved · 13 problems · 1 labs · 1 math · 3 intuition
+**19** solved · 13 problems · 1 labs · 2 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -36,6 +36,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Potential Outcomes and the ATE under Randomization](https://www.deep-ml.com/math-problems/102) | medium | 2026-12-29 | [solution](math/0102-potential-outcomes-and-the-ate-under-randomization) |
 | [YaRN: Which RoPE Frequencies to Stretch, and by How Much](https://www.deep-ml.com/math-problems/339) | hard | 2026-12-27 | [solution](math/0339-yarn-which-rope-frequencies-to-stretch-and-by-how-much) |
 
 ## Intuition
