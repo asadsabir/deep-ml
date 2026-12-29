@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**16** solved · 12 problems · 0 labs · 1 math · 3 intuition
+**17** solved · 13 problems · 0 labs · 1 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -19,6 +19,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Label Encoding for Ordinal Variables](https://www.deep-ml.com/problems/356) | easy | 2026-07-13 | [solution](problems/0356-label-encoding-for-ordinal-variables) |
 | [Vector Norms (L1/L2/L-inf) and the Frobenius Norm](https://www.deep-ml.com/problems/328) | easy | 2026-06-29 | [solution](problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm) |
 | [Alpha-Beta Pruning Implementation](https://www.deep-ml.com/problems/632) | medium | 2026-06-27 | [solution](problems/0632-alpha-beta-pruning-implementation) |
+| [Generate Sorted Polynomial Features](https://www.deep-ml.com/problems/32) | medium | 2026-12-29 | [solution](problems/0032-generate-sorted-polynomial-features) |
 | [Implementing a Kinematic Vehicle Model for Autonomous Driving](https://www.deep-ml.com/problems/498) | medium | 2026-06-28 | [solution](problems/0498-implementing-a-kinematic-vehicle-model-for-autonomous-driving) |
 | [Jacobian Matrix Calculation](https://www.deep-ml.com/problems/202) | medium | 2026-06-28 | [solution](problems/0202-jacobian-matrix-calculation) |
 | [Quaternion SLERP Interpolation](https://www.deep-ml.com/problems/1212) | medium | 2026-12-26 | [solution](problems/1212-quaternion-slerp-interpolation) |
