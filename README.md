@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**17** solved · 13 problems · 0 labs · 1 math · 3 intuition
+**18** solved · 13 problems · 1 labs · 1 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -25,6 +25,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Quaternion SLERP Interpolation](https://www.deep-ml.com/problems/1212) | medium | 2026-12-26 | [solution](problems/1212-quaternion-slerp-interpolation) |
 | [Distributed Mode/Median with Message Passing](https://www.deep-ml.com/problems/1097) | hard | 2026-06-27 | [solution](problems/1097-distributed-mode-median-with-message-passing) |
 | [Hybrid Vision Transformer for Multi-Task Driving Perception](https://www.deep-ml.com/problems/690) | hard | 2026-07-12 | [solution](problems/0690-hybrid-vision-transformer-for-multi-task-driving-perception) |
+
+## Labs
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Dimensionality Reduction with Sklearn](https://www.deep-ml.com/labs/15) | easy | 2026-12-29 | [solution](labs/0015-dimensionality-reduction-with-sklearn) |
 
 ## Math
 
