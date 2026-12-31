@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:54:59.969Z",
+  "generated_at": "2026-12-31T02:44:33.888Z",
   "items": {
     "problem:647": {
       "kind": "problem",
@@ -278,6 +278,19 @@
       "path": "math/0034-least-squares-and-the-normal-equations",
       "first_solved_at": "2026-12-31T00:54:59.400Z",
       "last_pushed_at": "2026-12-31T00:54:59.400Z"
+    },
+    "problem:191": {
+      "kind": "problem",
+      "id": "191",
+      "title": "PCA Color Augmentation",
+      "difficulty": "hard",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/191",
+      "path": "problems/0191-pca-color-augmentation",
+      "first_solved_at": "2026-12-31T02:44:33.281Z",
+      "last_pushed_at": "2026-12-31T02:44:33.281Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
