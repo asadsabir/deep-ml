@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:55:08.500Z",
+  "generated_at": "2027-01-01T02:57:39.663Z",
   "items": {
     "problem:647": {
       "kind": "problem",
@@ -304,6 +304,19 @@
       "last_pushed_at": "2027-01-01T00:55:07.799Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:242": {
+      "kind": "problem",
+      "id": "242",
+      "title": "Non-Maximum Suppression for Object Detection",
+      "difficulty": "hard",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/242",
+      "path": "problems/0242-non-maximum-suppression-for-object-detection",
+      "first_solved_at": "2027-01-01T02:57:39.000Z",
+      "last_pushed_at": "2027-01-01T02:57:39.000Z",
+      "language": "python",
+      "lines": 65
     }
   }
 }
